@@ -11,4 +11,5 @@ I run [Visual Artisan](https://visualartisan.fr), a web studio by the sea. Betwe
 - **[Ardoise](https://github.com/generalentropy/obsidian-ardoise)**: a clean, calm theme for Obsidian
 - **[Catppuccin vibes](https://github.com/generalentropy/catppuccin-vibes)**: icons and wallpapers for Catppuccin lovers
 - **[t-zero](https://github.com/generalentropy/t-zero)**: my Next.js starter, ready to go
+- **[MyMiniFactory](https://www.myminifactory.com/users/entr0py)**: things I design for 3D printing
 - **[eddynicolle.fr](https://eddynicolle.fr)**: sometimes, I make art
